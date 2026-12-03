@@ -1,0 +1,10 @@
+# 测试与临时文件
+_test.ps1
+_check.js
+*.tmp
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
